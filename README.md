@@ -12,7 +12,7 @@ It lists the skills in this repo and asks which to install and for which agents 
 
 ## ⚠️ Use at your own risk
 
-**Treat everything in this repo as vibe coded.** Much of itt was written by an AI, steered by me, and tested only as far as "it worked on my machine for the thing I was doing."
+**Treat everything in this repo as vibe coded.** Much of it was written by an AI, steered by me, and tested only as far as "it worked on my machine for the thing I was doing."
 
 - Nothing here has been reviewed line by line.
 - Nothing here has tests worth trusting.
