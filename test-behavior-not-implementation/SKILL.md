@@ -21,7 +21,3 @@ A test can pin an invariant instead of a call, such as a key that must exist in 
 ## Prove each test
 
 Before you finish, prove that each new test fails when you expect it to and for the reason you expect. Break the behavior in the code, run the test, and see it fail. Then restore the code and see it pass.
-
-## Source
-
-Adapted from `principle-test-behavior-not-implementation` in [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan, through the [pstack-codex](https://github.com/ScriptedAlchemy/pstack-codex) port (MIT License, see `LICENSE`). Changed: shortened the name, removed the link to the Codex runtime contract, and added "Prove each test".

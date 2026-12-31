@@ -20,3 +20,7 @@ It lists the skills in this repo and asks which to install and for which agents 
 - Anything may change or break without notice.
 
 No warranty, no support, no promises. If you use any of it, you own the outcome.
+
+## Credits
+
+- `test-behavior-not-implementation` is adapted from `principle-test-behavior-not-implementation` in [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan, through the [pstack-codex](https://github.com/ScriptedAlchemy/pstack-codex) port. It uses the MIT License (see the `LICENSE` file in the skill's folder). I shortened the name, removed a link to a Codex-only file, and added the "Prove each test" section.
