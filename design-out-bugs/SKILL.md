@@ -1,6 +1,6 @@
 ---
 name: design-out-bugs
-description: Look for a small refactor that makes a whole class of bugs impossible before writing a local fix. Use whenever you are about to fix a bug, including one you find during other work, a failing test, a review finding, or a request to fix, debug, or patch something.
+description: Use before fixing any bug, including one you find during other work, a failing test, or a review finding. Looks for a small refactor that makes the whole class of bugs impossible before settling for a local fix.
 ---
 
 Do not start with the simplest fix. Before you edit code, ask:
